@@ -1,0 +1,65 @@
+
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "iPhone 17 Pro Max",
+      "price": 159990,
+      "category": "iPhone 17",
+      "inStock": true,
+      "rating": 5.0,
+      "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=800",
+      "description": "Флагманский смартфон Apple с мощным процессором, профессиональной камерой и большим дисплеем."
+    },
+    {
+      "id": 2,
+      "title": "iPhone 17 Pro",
+      "price": 139990,
+      "category": "iPhone 17",
+      "inStock": true,
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=800",
+      "description": "Компактный профессиональный смартфон с отличной производительностью и продвинутой камерой."
+    },
+    {
+      "id": 3,
+      "title": "iPhone 16 Pro Max",
+      "price": 129990,
+      "category": "iPhone 16",
+      "inStock": true,
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=800",
+      "description": "Большой дисплей, мощная камера и высокая производительность для любых задач."
+    },
+    {
+      "id": 4,
+      "title": "iPhone 16",
+      "price": 89990,
+      "category": "iPhone 16",
+      "inStock": false,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=800",
+      "description": "Универсальный смартфон с ярким дисплеем и отличной камерой."
+    },
+    {
+      "id": 5,
+      "title": "iPhone 15 Pro",
+      "price": 99990,
+      "category": "iPhone 15",
+      "inStock": true,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=800",
+      "description": "Стильный смартфон с титановым корпусом и профессиональной системой камер."
+    },
+    {
+      "id": 6,
+      "title": "iPhone 15",
+      "price": 74990,
+      "category": "iPhone 15",
+      "inStock": true,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=800",
+      "description": "Надёжный смартфон для повседневного использования, общения и фотографий."
+    }
+  ]
+}
